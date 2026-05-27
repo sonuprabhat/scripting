@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dronacharya Bhawan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav>
+  <h1>Dronacharya Bhawan</h1>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#fees">Fees</a></li>
+    <li><a href="#login">Login</a></li>
+    <li><a href="#leave">Leave</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#notices">Notices</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div>
+    <h2>Welcome to Dronacharya Bhawan</h2>
+    <p>A safe and comfortable home for students at NIT Kurukshetra</p>
+    <a href="#about">Learn More</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About the Hostel</h2>
+  <p>Dronacharya Bhawan is a boys' hostel at NIT Kurukshetra providing comfortable accommodation to students. The hostel offers furnished rooms, a mess facility, 24/7 security, high-speed Wi-Fi, and a dedicated study environment to help students focus on their academics.</p>
+</section>
+
+<section id="fees">
+  <h2>Fee Structure</h2>
+  <div class="fee-box">
+    <h3>Per Semester Fee</h3>
+    <p class="total">&#8377;35,000</p>
+    <table>
+      <tr><th>Item</th><th>Amount</th></tr>
+      <tr><td>Food (Mess)</td><td>&#8377;18,000</td></tr>
+      <tr><td>Electricity</td><td>&#8377;5,000</td></tr>
+      <tr><td>Wi-Fi</td><td>&#8377;2,000</td></tr>
+      <tr><td>Workers Salary</td><td>&#8377;6,500</td></tr>
+      <tr><td>Miscellaneous</td><td>&#8377;3,500</td></tr>
+      <tr><td><strong>Total</strong></td><td><strong>&#8377;35,000</strong></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="login">
+  <h2>Student Login</h2>
+  <div class="form-box">
+    <h3>Login to Resident Portal</h3>
+    <label>Student ID</label>
+    <input type="text" id="studentId" placeholder="e.g. 22CSXXX" />
+    <label>Password</label>
+    <input type="password" id="password" placeholder="Enter password" />
+    <button onclick="handleLogin()">Login</button>
+  </div>
+</section>
+
+<section id="leave">
+  <h2>Leave Application</h2>
+  <div class="leave-form">
+    <label>Full Name</label>
+    <input type="text" placeholder="Your full name" />
+    <label>Student ID</label>
+    <input type="text" placeholder="e.g. 22CSXXX" />
+    <label>Room Number</label>
+    <input type="text" placeholder="e.g. 204" />
+    <label>Departure Date</label>
+    <input type="date" />
+    <label>Return Date</label>
+    <input type="date" />
+    <label>Reason</label>
+    <textarea placeholder="Briefly describe the reason for leave"></textarea>
+    <label>Leave Type</label>
+    <select>
+      <option>Home Visit</option>
+      <option>Medical</option>
+      <option>Academic</option>
+      <option>Emergency</option>
+    </select>
+    <button onclick="handleLeave()">Submit</button>
+  </div>
+</section>
+
+<section id="location">
+  <h2>Location</h2>
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.5!2d76.8197!3d29.9457!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390e3e1b5555555%3A0x5555555555555555!2sNIT%20Kurukshetra!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="contact-details">
+    <p><strong>Address:</strong> Dronacharya Bhawan, NIT Kurukshetra, Haryana - 136119</p>
+    <p><strong>Email:</strong> h4@nitkkr.ac.in</p>
+    <p><strong>Supervisor:</strong> +91 98XXX XX321</p>
+    <p><strong>Warden:</strong> +91 94XXX XX786</p>
+  </div>
+</section>
+
+<section id="notices">
+  <h2>Notice Board</h2>
+  <ul class="notice-list">
+    <li>Fee payment for next semester due by June 30. <span>May 20, 2025</span></li>
+    <li>Hostel will remain closed from June 15 to July 8 for summer break. <span>May 18, 2025</span></li>
+    <li>Wi-Fi maintenance scheduled on May 28 from 10 AM to 1 PM. <span>May 15, 2025</span></li>
+    <li>All residents must register for next semester by May 31. <span>May 10, 2025</span></li>
+  </ul>
+</section>
+
+<footer>
+  <p>&copy; 2025 Dronacharya Bhawan, NIT Kurukshetra. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
